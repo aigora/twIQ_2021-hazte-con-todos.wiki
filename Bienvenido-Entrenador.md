@@ -4,3 +4,6 @@ Aqui expondremos una explicacion detalla del funcionamiento y cada una de las pa
 
 ### Codigo Explicado
 
+En el codigo hemos usado diversas funciones las cuales son:
+# Librerias
+
