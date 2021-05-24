@@ -5,5 +5,18 @@ Aqui expondremos una explicacion detalla del funcionamiento y cada una de las pa
 ### Codigo Explicado
 
 En el codigo hemos usado diversas funciones las cuales son:
-# Librerias
 
+* Librerias
+> <stdio.h>, <string.h>, <wchar.h>, <locale.h>, <conio.h>.
+
+*Funciones
+Hemos usado tres funciones, dos void y una int.
+> La primera void sirve para el buscador de pokemons por nombre. 
+> La segunda void lo usamos para imprimir un banner de una pokeball.
+> Por ultimo la funcion int la hemos empleado para que nos permita que el usuario pueda elegir si volver al menu inicial o terminar el programa.
+
+* Struct 
+> Se ha usada una estructura para almacenar la informacion correspondiente a cada pokemon.
+
+El resto del programa consiste en una gran switch case donde se puede ir elegiendo las distintas opciones en funcion de lo que se quiera buscar, en la primera opcion se entrará al buscador de pokemons donde se puede elegir si lo buscaremos por el nombre o por el numero que tiene en la pokedex; tambien se da la opcion de poder buscar otros pokemons. En la opcion dos se entrara en un segundo menu, donde se elegira entre 4 opciones mas; aqui lo q se podra hacer es abrir una serie de ficheros para leer infomacion sobre gimnasion, objetos y personajes de los juegos.
+La 3º opcion es para finalizar el programa. La cuarta opcion es para saber hacerca de nosotros; y en la ultima opcion se puede leer un fichero para saber como funciona el programa.
