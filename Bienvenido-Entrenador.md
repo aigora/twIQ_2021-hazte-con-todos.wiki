@@ -11,6 +11,8 @@ En el codigo hemos usado diversas funciones las cuales son:
 
 * Funciones
 > Hemos usado tres funciones, dos void y una int.
+***
+
 > La primera void sirve para el buscador de pokemons por nombre. 
 > La segunda void lo usamos para imprimir un banner de una pokeball.
 > Por ultimo la funcion int la hemos empleado para que nos permita que el usuario pueda elegir si volver al menu inicial o terminar el programa.
