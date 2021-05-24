@@ -9,7 +9,7 @@ En el codigo hemos usado diversas funciones las cuales son:
 * Librerias
 > <stdio.h>, <string.h>, <wchar.h>, <locale.h>, <conio.h>.
 
-*Funciones
+* Funciones
 Hemos usado tres funciones, dos void y una int.
 > La primera void sirve para el buscador de pokemons por nombre. 
 > La segunda void lo usamos para imprimir un banner de una pokeball.
