@@ -20,7 +20,8 @@ En el codigo hemos usado diversas funciones las cuales son:
 ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20pokeball.png)
 
 > Por ultimo la funcion int la hemos empleado para que nos permita que el usuario pueda elegir si volver al menu inicial o terminar el programa.
-> ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20Vuelta%20Atras.png)
+
+![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20Vuelta%20Atras.png)
 
 * Struct 
 > Se ha usada una estructura para almacenar la informacion correspondiente a cada pokemon.
