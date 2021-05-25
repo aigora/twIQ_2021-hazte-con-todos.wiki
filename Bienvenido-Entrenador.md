@@ -7,7 +7,7 @@ Aqui expondremos una explicacion detalla del funcionamiento y cada una de las pa
 En el codigo hemos usado diversas funciones las cuales son:
 
 * Librerias
-> <stdio.h>, <string.h>, <wchar.h>, <locale.h>, <conio.h>.
+> <stdio.h>, <string.h>, <wchar.h>, <locale.h> y <conio.h>.
 
 * Funciones
 > Hemos usado tres funciones, dos void y una int.
