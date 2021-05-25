@@ -22,7 +22,7 @@ En el codigo hemos usado diversas funciones las cuales son:
 
 * Struct 
 > Se ha usada una estructura para almacenar la informacion correspondiente a cada pokemon.
-![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Untitled%20Diagram(1).jpg)
+![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Desktop%20Screenshot%202021.05.25%20-%2013.27.50.52.png)
 
 El resto del programa consiste en una gran switch case donde se puede ir elegiendo las distintas opciones en funcion de lo que se quiera buscar, en la primera opcion se entrará al buscador de pokemons donde se puede elegir si lo buscaremos por el nombre o por el numero que tiene en la pokedex; tambien se da la opcion de poder buscar otros pokemons. En la opcion dos se entrara en un segundo menu, donde se elegira entre 4 opciones mas; aqui lo q se podra hacer es abrir una serie de ficheros para leer infomacion sobre gimnasion, objetos y personajes de los juegos.
 La 3º opcion es para finalizar el programa. La cuarta opcion es para saber hacerca de nosotros; y en la ultima opcion se puede leer un fichero para saber como funciona el programa.
