@@ -17,6 +17,7 @@ En el codigo hemos usado diversas funciones las cuales son:
 > La primera void sirve para el buscador de pokemons por nombre.
  
 > La segunda void lo usamos para imprimir un banner de una pokeball.
+
 ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20pokeball.png)
 
 > Por ultimo la funcion int la hemos empleado para que nos permita que el usuario pueda elegir si volver al menu inicial o terminar el programa.
