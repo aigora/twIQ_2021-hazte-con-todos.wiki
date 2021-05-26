@@ -12,17 +12,17 @@ En el codigo hemos usado diversas funciones las cuales son:
 > <stdio.h>, <string.h>, <wchar.h>, <locale.h> y <conio.h>.
 
 * Funciones
-> Hemos usado tres funciones, dos void y una int.
+> Hemos usado tres funciones, una void y dos int.
 
-> La primera void sirve para el buscador de pokemons por nombre.
+> La primera int sirve para el buscador de pokemons por nombre.
  
 ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20Buscador.png)
 
-> La segunda void lo usamos para imprimir un banner de una pokeball.
+> Lafuncion void la usamos para imprimir un banner de una pokeball.
 
 ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20pokeball.png)
 
-> Por ultimo la funcion int la hemos empleado para que nos permita que el usuario pueda elegir si volver al menu inicial o terminar el programa.
+> Por ultimo la segunda funcion int la hemos empleado para que nos permita que el usuario pueda elegir si volver al menu inicial o terminar el programa.
 
 ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20Vuelta%20Atras.png)
 
