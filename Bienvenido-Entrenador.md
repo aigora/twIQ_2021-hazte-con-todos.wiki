@@ -1,6 +1,6 @@
-WIKI DE _**HAZTE CON TODOS**_
+**WIKI DE _**HAZTE CON TODOS**_**
 
--**Video de la consola en funcionamiento:**
+-****Video de la consola en funcionamiento:****
 
 https://youtu.be/hgpKYEpIm5w
 
