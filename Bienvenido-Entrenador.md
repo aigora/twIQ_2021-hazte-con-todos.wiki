@@ -6,7 +6,7 @@
 
 https://youtu.be/hgpKYEpIm5w
 
-### **Codigo Explicado**
+## **Codigo Explicado**
 
 En el codigo hemos usado diversas funciones las cuales son:
 
