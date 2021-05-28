@@ -7,7 +7,7 @@
 https://youtu.be/hgpKYEpIm5w
 
 ## **Codigo Explicado**
-
+Aqui expondremos una explicacion detalla del funcionamiento y cada una de las partes, comandos y ficheros usados en este programa. Tambien al final habra un video en el que se podra ver como se ejecuta el programa.
 En el codigo hemos usado diversas funciones las cuales son:
 
 * Librerias
@@ -49,5 +49,3 @@ La 3º opcion es para finalizar el programa. La cuarta opcion es para saber acer
 ### Diagrama de flujo
 
 ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Untitled%20Diagram.jpg)
-
-Aqui expondremos una explicacion detalla del funcionamiento y cada una de las partes, comandos y ficheros usados en este programa. Tambien al final habra un video en el que se podra ver como se ejecuta el programa.
