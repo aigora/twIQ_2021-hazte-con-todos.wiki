@@ -34,8 +34,7 @@ En el codigo hemos usado diversas funciones las cuales son:
 
 * Struct 
 > Se ha usada una estructura para almacenar la informacion correspondiente a cada pokemon.
-
-![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Struct%20Pokemons.png)
+> ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Struct%20Pokemons.png)
 
 * Ficheros
 > Hemos usado 6 ficheros; el primero es para cargar la lista de pokemons en la estructura del programa; dos de ellos son para los gimnasios; otro para la informacion de los personajes y otro para los objetos, y el ultimo es para la informacion de como funciona el programa. 
