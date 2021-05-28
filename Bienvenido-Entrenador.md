@@ -41,7 +41,7 @@ En el codigo hemos usado diversas funciones las cuales son:
 
 
 El resto del programa consiste en una gran switch case donde se puede ir elegiendo las distintas opciones en funcion de lo que se quiera buscar.
-En la primera opcion se entrará al buscador de pokemons donde se puede elegir si lo buscaremos por el nombre o por el numero que tiene en la pokedex; tambien se da la opcion de poder buscar otros pokemons y permitiendo el usuario como en el resto de opciones del programa si se quiere volver al menu o finalizar el programa. 
+En la primera opcion se entrará al buscador de pokemons donde se puede elegir si lo buscaremos por el nombre o por el numero que tiene en la pokedex; tambien se da la opcion de poder buscar otros pokemons y permitiendo el usuario como en el resto de opciones del programa si se quiere volver al menu o finalizar el programa. ``
 En la opcion dos se entrara a un segundo menu, donde se elegira entre 4 opciones mas; aqui lo q se podra hacer es abrir una serie de ficheros para leer infomacion sobre gimnasion, objetos y personajes de los juegos.
 La 3º opcion es para finalizar el programa. La cuarta opcion es para saber acerca de quienes somos nosotros; y por ultimo en la opcion 5 se abre un fichero que explica de forma resumida como funciona el programa.
 
