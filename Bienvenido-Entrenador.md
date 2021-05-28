@@ -2,7 +2,7 @@
 
 ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/logo/hazte%20con%20todos.jpeg)
 
--****Video de la consola en funcionamiento:****
+****Video de la consola en funcionamiento:****
 
 https://youtu.be/hgpKYEpIm5w
 
