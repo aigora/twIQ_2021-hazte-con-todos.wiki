@@ -17,19 +17,19 @@ En el codigo hemos usado diversas funciones las cuales son:
 > Hemos usado cuatro funciones, una void, una char y dos int.
 
 > La primera int sirve para el buscador de pokemons por nombre.
- 
+> 
 > ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20Buscador.png)
 
 > La funcion void la usamos para imprimir un banner de una pokeball.
-
+> 
 > ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20pokeball.png)
 
 > La funcion char se usa para que carga el fichero con la informacion de cada pokemon dentro de la estructura que lo almacena.
-
+> 
 > ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20Carga%20del%20ficheros.png)
 
 > Por ultimo la segunda funcion int la hemos empleado para que nos permita que el usuario pueda elegir si volver al menu inicial o terminar el programa.
-
+> 
 > ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Funcion%20Vuelta%20Atras.png)
 
 * Struct 
@@ -47,6 +47,4 @@ La 3º opcion es para finalizar el programa. La cuarta opcion es para saber hace
 
 ### Diagrama de flujo
 ![](https://github.com/aigora/twIQ_2021-hazte-con-todos/blob/master/Imagenes/Diagrama%20de%20flujo.jpg)
-
-***
 Aqui expondremos una explicacion detalla del funcionamiento y cada una de las partes, comandos y ficheros usados en este programa. Tambien al final habra un video en el que se podra ver como se ejecuta el programa.
